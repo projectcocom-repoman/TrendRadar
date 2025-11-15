@@ -1,0 +1,53 @@
+# TrendRadar Dossier Index
+
+- `01-executive-summary.md`: A high-level overview of the TrendRadar project.
+- `02-clone-build-friction.md`: A step-by-step guide to cloning and building the TrendRadar application.
+- `03-architecture-overview.md`: A visual representation of TrendRadar's architecture and data flow.
+- `04-core-algorithms.md`: An analysis of the core algorithms used in TrendRadar.
+- `05-entry-points.md`: A detailed breakdown of all public entry points to the TrendRadar application.
+- `06-configuration-deep-dive.md`: A comprehensive guide to configuring TrendRadar.
+- `07-dependency-inventory.md`: An inventory of all dependencies used in the TrendRadar project.
+- `08-security-surface-analysis.md`: An analysis of the security posture of the TrendRadar application.
+- `09-performance-benchmarks.md`: A report on the performance of the TrendRadar application.
+- `10-test-coverage-report.md`: A report on the test coverage of the TrendRadar codebase.
+- `11-code-style-quality.md`: An analysis of the code style and quality of the TrendRadar codebase.
+- `12-documentation-quality.md`: An assessment of the quality of the TrendRadar documentation.
+- `13-error-log-surface.md`: An analysis of the error logging and reporting mechanisms in TrendRadar.
+- `14-internationalization-localization.md`: An analysis of the internationalization and localization support in TrendRadar.
+- `15-accessibility-audit.md`: An audit of the accessibility of the TrendRadar application.
+- `16-license-compliance.md`: A report on the license compliance of the TrendRadar project.
+- `17-package-metadata.md`: A detailed breakdown of the package metadata for the TrendRadar project.
+- `18-dockerfile-telemetry.md`: An analysis of the Dockerfile and Docker image for the TrendRadar application.
+- `19-ci-cd-pipeline.md`: An analysis of the CI/CD pipeline for the TrendRadar project.
+- `20-issue-pr-ecology.md`: An analysis of the issue and pull request ecosystem for the TrendRadar project.
+- `21-contributor-covenant.md`: A report on the contributor covenant for the TrendRadar project.
+- `22-changelog-release-notes.md`: A report on the changelog and release notes for the TrendRadar project.
+- `23-roadmap-governance.md`: A report on the roadmap and governance model for the TrendRadar project.
+- `24-adoption-signals.md`: An analysis of the adoption signals for the TrendRadar project.
+- `25-extension-plugin-api.md`: An analysis of the extension and plugin API for the TrendRadar application.
+- `26-data-models-schemas.md`: An analysis of the data models and schemas used in the TrendRadar application.
+- `27-migration-guides.md`: A guide to migrating to TrendRadar from other similar tools.
+- `28-operational-runbook.md`: An operational runbook for the TrendRadar application.
+- `29-cost-model.md`: A cost model for running the TrendRadar application.
+- `30-env-vars-secrets.md`: A report on the environment variables and secrets used in the TrendRadar application.
+- `31-observability-telemetry.md`: An analysis of the observability and telemetry mechanisms in TrendRadar.
+- `32-backward-compatibility.md`: A report on the backward compatibility of the TrendRadar application.
+- `33-legal-privacy-gdpr.md`: A report on the legal, privacy, and GDPR compliance of the TrendRadar application.
+- `34-competitive-landscape.md`: An analysis of the competitive landscape for TrendRadar.
+- `35-novel-research-citations.md`: A report on the novel research citations for TrendRadar.
+- `36-hidden-gems-easter-eggs.md`: A report on the hidden gems and easter eggs in the TrendRadar codebase.
+- `37-UI-UX-inventory.md`: An inventory of the UI/UX components in the TrendRadar application.
+- `38-assets-binaries.md`: A report on the assets and binaries used in the TrendRadar project.
+- `39-localisation-assets.md`: A report on the localization assets used in the TrendRadar project.
+- `40-scripts-utilities.md`: A report on the scripts and utilities used in the TrendRadar project.
+- `41-sample-data-fixtures.md`: A report on the sample data and fixtures used in the TrendRadar project.
+- `42-known-limitations.md`: A report on the known limitations of the TrendRadar application.
+- `43-future-breakage-predictions.md`: A report on the future breakage predictions for the TrendRadar application.
+- `44-maintainer-interview-questions.md`: A list of potential interview questions for the maintainers of TrendRadar.
+- `45-glossary-jargon.md`: A glossary of jargon and acronyms used in the TrendRadar project.
+- `46-faq-user-mailing-list.md`: A list of frequently asked questions from the TrendRadar user community.
+- `47-benchmark-raw-outputs.md`: A report on the raw outputs of the TrendRadar benchmarks.
+- `48-openapi-grpc-graphql-md.md`: A report on the OpenAPI, gRPC, and GraphQL schemas for the TrendRadar application.
+- `49-manifest.md`: A manifest of all the files in the TrendRadar dossier.
+
+---
